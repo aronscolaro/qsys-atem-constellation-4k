@@ -1,0 +1,29 @@
+{
+  "name": "atem-constellation4k-qsys-plugin",
+  "version": "1.0.3",
+  "private": true,
+  "description": "Q-SYS plugin for the Blackmagic Design ATEM 1 M/E Constellation 4K.",
+  "scripts": {
+    "build": "node tools/build.js",
+    "build:qplugx": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/build-qplugx.ps1",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node tests/run.js",
+    "verify": "node tools/verify.js",
+    "check": "npm run typecheck && npm test && npm run build && npm run verify",
+    "test:hardware:readonly": "tsx tools/atem-readonly.ts",
+    "install:qsys": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/install.ps1"
+  },
+  "dependencies": {
+    "atem-connection": "3.9.0",
+    "threadedclass": "1.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "fengari": "^0.1.4",
+    "tsx": "^4.20.0",
+    "typescript": "^5.8.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
