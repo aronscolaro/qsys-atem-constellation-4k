@@ -1,10 +1,19 @@
 # ATEM 1 M/E Constellation 4K Control Suite for Q-SYS
 
+<!-- current-main-package -->
+**Developed by Aron Scolaro** · [GPLv3](LICENSE) · Version 1.0.4
+
+[Download the current Q-SYS package](https://github.com/aronscolaro/qsys-atem-constellation-4k/raw/refs/heads/main/downloads/qsys-atem-constellation-4k.zip) · [SHA-256](downloads/SHA256SUMS.txt)
+
+Install the files in `Plugins/`. The archive includes the corresponding editable code in `Source/`. Install only one format for each plugin ID.
+
+Auto Connect waits for a target address. A missing or invalid IPv4 address resets the connection toggle and leaves the switcher disconnected.
+
 Control a Blackmagic Design ATEM 1 M/E Constellation 4K directly over UDP from Q-SYS Designer 10.2 and a compatible Core. The switcher provides 10 SDI inputs, six AUX outputs, one M/E, four upstream keyers, and one downstream keyer.
 
 ## Install
 
-1. [Download the `.qplugx`](https://github.com/aronscolaro/qsys-atem-constellation-4k/releases/download/v1.0.3/ATEM_1ME_Constellation_4K_Control_Suite.qplugx).
+1. Extract the plugin package linked above and select the .qplugx in the Plugins folder.
 2. Install it in the Q-SYS Designer plugins directory and restart Designer.
 3. Add **Video → Blackmagic Design → ATEM 1 M/E Constellation 4K Control Suite**.
 4. Enter the switcher's IPv4 address in **Setup**.

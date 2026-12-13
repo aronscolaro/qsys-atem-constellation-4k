@@ -1,6 +1,6 @@
 {
   "name": "atem-constellation4k-qsys-plugin",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "private": true,
   "license": "GPL-3.0-only",
   "description": "Q-SYS plugin for the Blackmagic Design ATEM 1 M/E Constellation 4K.",

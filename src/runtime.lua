@@ -476,7 +476,16 @@ if Controls then
 
   local function connect()
     local ip = targetIp()
-    if not validIPv4(ip) then setError("Invalid ATEM IPv4 address: " .. ip); setStatus("Invalid ATEM IP"); return end
+    if not validIPv4(ip) then
+      connect_desired = false
+      timer:Stop()
+      resetSession()
+      closeSocket()
+      setBool("Connect", false)
+      setError(ip == "" and "" or "Invalid ATEM IPv4 address: " .. ip)
+      setStatus(ip == "" and "ATEM IP required" or "Invalid ATEM IP")
+      return
+    end
     connect_desired = true
     setBool("Connect", true)
     resetSession()
@@ -647,9 +656,11 @@ if Controls then
 
   suppress_events = true
   setText("IPAddress", trim(ctl("IPAddress") and ctl("IPAddress").String) ~= "" and ctl("IPAddress").String or DEFAULT_IP)
-  setBool("Connect", AUTO_CONNECT)
+  setBool("Connect", false)
   suppress_events = false
   updateFeedback()
   setStatus("Ready")
-  if AUTO_CONNECT then connect() end
+  if AUTO_CONNECT then
+    if targetIp() == "" then setStatus("ATEM IP required") else connect() end
+  end
 end

@@ -333,5 +333,7 @@ function GetControlLayout(props)
   elseif pageName == "Macros" then drawMacros()
   else drawSetup() end
 
+  label("Developed by Aron Scolaro  ·  GPLv3", 18, height - 26, 510, 20, 10, ATEM_COLOR.MutedText, "Left")
+  label("Co-developer: Jota Soares", 590, height - 26, 510, 20, 10, ATEM_COLOR.MutedText, "Right")
   return layout, graphics
 end

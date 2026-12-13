@@ -1,3 +1,5 @@
+-- Developed by Aron Scolaro
+-- SPDX-License-Identifier: GPL-3.0-only
 -- Blackmagic Design ATEM 1 M/E Constellation 4K Control Suite for Q-SYS.
 
 ATEM_DEVICE_NAME = "ATEM 1 M/E Constellation 4K Control Suite"
@@ -38,8 +40,8 @@ ATEM_COLOR = {
 
 PluginInfo = {
   Name = "Video~Blackmagic Design~ATEM 1 M/E Constellation 4K Control Suite",
-  Version = "1.0.3",
-  BuildVersion = "1.0.3.0",
+  Version = "1.0.4",
+  BuildVersion = "1.0.4.0",
   Id = "4f3cfa56-3c0a-4f3e-9b83-88f6a8e620f4",
   Author = "Aron Scolaro, Jota Soares",
   Description = "Direct UDP control for the Blackmagic Design ATEM 1 M/E Constellation 4K: switcher, six AUX outputs, keyers and macros.",
