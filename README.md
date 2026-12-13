@@ -1,15 +1,29 @@
 # ATEM 1 M/E Constellation 4K Control Suite for Q-SYS
 
-<!-- current-main-package -->
-**Developed by Aron Scolaro** · [GPLv3](LICENSE) · Version 1.0.4
+![Version 1.0.4](docs/badges/version.svg) ![Q-SYS Designer 10.5.1 F6](docs/badges/designer.svg) [![License GPLv3](docs/badges/license.svg)](LICENSE)
 
-[Download the current Q-SYS package](https://github.com/aronscolaro/qsys-atem-constellation-4k/raw/refs/heads/main/downloads/qsys-atem-constellation-4k.zip) · [SHA-256](downloads/SHA256SUMS.txt)
+Switch ten SDI sources, route six AUX outputs and operate keyers and macros on a Blackmagic ATEM 1 M/E Constellation 4K over UDP.
 
-Install the files in `Plugins/`. The archive includes the corresponding editable code in `Source/`. Install only one format for each plugin ID.
+[![Download Q-SYS ZIP](docs/badges/download.svg)](https://github.com/aronscolaro/qsys-atem-constellation-4k/raw/refs/heads/main/downloads/qsys-atem-constellation-4k.zip)　[SHA-256](downloads/SHA256SUMS.txt)　·　**Developed by Aron Scolaro**　·　[aronscolaro.com](https://aronscolaro.com)
 
-Auto Connect waits for a target address. A missing or invalid IPv4 address resets the connection toggle and leaves the switcher disconnected.
+![Constellation preview and program banks for ten inputs with transition controls](docs/images/atem-constellation-01-switcher.png)
 
-Control a Blackmagic Design ATEM 1 M/E Constellation 4K directly over UDP from Q-SYS Designer 10.2 and a compatible Core. The switcher provides 10 SDI inputs, six AUX outputs, one M/E, four upstream keyers, and one downstream keyer.
+Use **PVW** to stage the next source. The panel asks for an ATEM IP until you configure a target.
+
+Set the switcher address in **Setup**. Check synchronization and model feedback before using **Cut** or **Auto**.
+
+Extract the ZIP and install **Plugins/ATEM_1ME_Constellation_4K_Control_Suite.qplugx**. Keep one installed copy per plugin ID.
+
+## Panels and properties
+
+Captured in Q-SYS Designer 10.5.1 on Windows in local emulation (F6).
+
+<details>
+<summary>Connection properties</summary>
+
+![Constellation IP, UDP port, frame rate and automatic connection settings](docs/images/atem-constellation-properties.png)
+
+</details>
 
 ## Install
 
